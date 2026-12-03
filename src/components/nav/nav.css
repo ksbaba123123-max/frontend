@@ -1,0 +1,95 @@
+/* ReddyBook .new-middle-menus strip */
+.mainnav {
+  flex: none;
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  height: 55px;
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+  scrollbar-width: none;
+}
+
+.mainnav::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-btn {
+  flex: 0 0 auto;
+  min-width: 56px;
+  height: 40px;
+  margin: 0 1px;
+  padding: 2px 8px 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #000;
+  font-family: var(--font-family-base);
+}
+
+.nav-btn span:last-child {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  line-height: 1.1;
+}
+
+.nav-btn .glyph {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.nav-btn .pulse {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #e11d48;
+  box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.25);
+}
+
+.nav-btn:hover:not(.active):not(.fantasy):not(.casino) {
+  background: #f3f3f3;
+}
+
+/* Active = black chip (Home on reference) */
+.nav-btn.active {
+  background: #000;
+  color: #fff;
+}
+
+.nav-btn.active .pulse {
+  background: #35e08a;
+  box-shadow: 0 0 0 3px rgba(53, 224, 138, 0.25);
+}
+
+/* Fantasy 11 highlight */
+.nav-btn.fantasy,
+.nav-btn.active.fantasy {
+  background: #ffff34;
+  color: #000;
+}
+
+/* Casino highlight */
+.nav-btn.casino,
+.nav-btn.active.casino {
+  background: var(--theme-secondary-color);
+  color: #fff;
+}
+
+@media (max-width: 700px) {
+  .mainnav {
+    height: 52px;
+  }
+  .nav-btn {
+    min-width: 52px;
+    height: 40px;
+    padding: 2px 6px;
+  }
+}

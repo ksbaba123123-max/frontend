@@ -1,0 +1,139 @@
+/**
+ * Design tokens mapped from design-tokens.json (ReddyBook / target site).
+ * Brand: primary #C10930, secondary #6D081D, dark #343435
+ * Font: Titillium Web
+ */
+
+:root {
+  /* ── Brand (target site) ── */
+  --theme-primary-color: #c10930;
+  --theme-secondary-color: #6d081d;
+  --dark-color: #343435;
+
+  --color-primary: var(--theme-primary-color);
+  --color-secondary: var(--theme-secondary-color);
+  --color-dark: var(--dark-color);
+  --color-ink: #212529;
+  --color-muted: #838383;
+  --color-surface: #ffffff;
+  --color-surface-alt: #dfe8e9;
+  --color-bg: #1e1e1e;
+  --color-bg-deep: #000000;
+  --color-danger: #ff0000;
+  --color-highlight: #ffff47;
+  --color-maroon-deep: #470000;
+  --color-maroon-deeper: #430000;
+
+  /* Exchange odds chips (reddybook.info bl-box) */
+  --back: #66d1ff;
+  --lay: #ffb4c5;
+  --live: #16a34a;
+  --market-header-bg: #e9eff8;
+  --odds-ink: #1e1e1e;
+
+  /* Legacy aliases used by existing components */
+  --gold: #ffff47;
+  --gold-2: #e0b33a;
+  --ink: var(--color-ink);
+  --paper: var(--color-surface);
+  --field: #f3f4f6;
+  --maroon: var(--theme-primary-color);
+
+  /* ── Bootstrap-compatible palette (from extracted tokens) ── */
+  --bs-blue: #0d6efd;
+  --bs-indigo: #6610f2;
+  --bs-purple: #6f42c1;
+  --bs-pink: #d63384;
+  --bs-red: #dc3545;
+  --bs-orange: #fd7e14;
+  --bs-yellow: #ffc107;
+  --bs-green: #198754;
+  --bs-teal: #20c997;
+  --bs-cyan: #0dcaf0;
+  --bs-black: #000;
+  --bs-white: #fff;
+  --bs-gray: #6c757d;
+  --bs-gray-dark: #343a40;
+  --bs-gray-100: #f8f9fa;
+  --bs-gray-200: #e9ecef;
+  --bs-gray-300: #dee2e6;
+  --bs-gray-400: #ced4da;
+  --bs-gray-500: #adb5bd;
+  --bs-gray-600: #6c757d;
+  --bs-gray-700: #495057;
+  --bs-gray-800: #343a40;
+  --bs-gray-900: #212529;
+  --bs-primary: var(--theme-primary-color);
+  --bs-secondary: var(--theme-secondary-color);
+  --bs-success: #198754;
+  --bs-info: #0dcaf0;
+  --bs-warning: #ffc107;
+  --bs-danger: #dc3545;
+  --bs-light: #f8f9fa;
+  --bs-dark: #212529;
+  --bs-primary-rgb: 193, 9, 48;
+  --bs-secondary-rgb: 109, 8, 29;
+  --bs-success-rgb: 25, 135, 84;
+  --bs-info-rgb: 13, 202, 240;
+  --bs-warning-rgb: 255, 193, 7;
+  --bs-danger-rgb: 220, 53, 69;
+  --bs-light-rgb: 248, 249, 250;
+  --bs-dark-rgb: 33, 37, 41;
+  --bs-white-rgb: 255, 255, 255;
+  --bs-black-rgb: 0, 0, 0;
+  --bs-body-color-rgb: 33, 37, 41;
+  --bs-body-bg-rgb: 255, 255, 255;
+
+  /* ── Typography ── */
+  --font-family-base: "Titillium Web", sans-serif;
+  --bs-font-sans-serif: var(--font-family-base);
+  --bs-body-font-family: var(--font-family-base);
+  --bs-body-font-size: 1rem;
+  --bs-body-font-weight: 400;
+  --bs-body-line-height: 1.5;
+  --bs-body-color: #212529;
+  --bs-body-bg: #fff;
+
+  --font-size-xs: 9px;
+  --font-size-2xs: 10px;
+  --font-size-sm: 11px;
+  --font-size-md: 12px;
+  --font-size-base: 13px;
+  --font-size-lg: 15px;
+  --font-size-xl: 16px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 25px;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-black: 900;
+
+  /* ── Borders / radii ── */
+  --bs-border-width: 1px;
+  --bs-border-style: solid;
+  --bs-border-color: #dee2e6;
+  --bs-border-color-translucent: rgba(0, 0, 0, 0.175);
+  --bs-border-radius: 0.375rem;
+  --bs-border-radius-sm: 0.25rem;
+  --bs-border-radius-lg: 0.5rem;
+  --bs-border-radius-xl: 1rem;
+  --bs-border-radius-2xl: 2rem;
+  --bs-border-radius-pill: 50rem;
+
+  --bs-link-color: var(--theme-primary-color);
+  --bs-link-hover-color: var(--theme-secondary-color);
+  --bs-code-color: #d63384;
+  --bs-highlight-bg: #fff3cd;
+  --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
+
+  /* ── Swiper ── */
+  --swiper-theme-color: var(--theme-primary-color);
+  --swiper-navigation-size: 44px;
+
+  /* ── Layout chrome (ReddyBook shell) ── */
+  --header-height: 56px;
+  --nav-height: 40px;
+  --sidebar-width: 220px;
+  --betslip-width: 280px;
+}

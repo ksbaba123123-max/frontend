@@ -1,0 +1,324 @@
+/* Pixel pass vs reddybook.info .login-popup / .login-block */
+
+.login-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.55);
+  overflow-y: auto;
+}
+
+.login-dialog {
+  position: relative;
+  width: min(500px, 100%);
+  background: #005098;
+  color: #fff;
+  border: 0;
+  border-radius: 0;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.45);
+  font-family: var(--font-family-base, "Titillium Web", sans-serif);
+  overflow: hidden;
+}
+
+.login-dialog .login-x {
+  position: absolute;
+  top: 4px;
+  right: 10px;
+  z-index: 3;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.login-carousel {
+  display: none;
+}
+
+.login-sec {
+  padding: 28px 30px 18px;
+}
+
+.login-sec h2 {
+  margin: 0 0 16px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login-form label.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"],
+.login-form input[type="tel"],
+.login-form input[type="email"] {
+  height: 38px;
+  border: 0;
+  border-radius: 4px;
+  padding: 0 12px;
+  background: #003d78;
+  color: #fff;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.login-form input::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.login-form input:focus {
+  outline: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.login-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+  color: #fff;
+  cursor: pointer;
+}
+
+.login-check input {
+  width: 16px;
+  height: 16px;
+  accent-color: #fff;
+}
+
+.login-forgot {
+  display: block;
+  margin: 2px auto 4px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 13px;
+  font-family: inherit;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.login-forgot:hover {
+  text-decoration: underline;
+}
+
+.btn-login-white {
+  width: 100%;
+  height: 35px;
+  border: 0;
+  border-radius: 4px;
+  background: #fff;
+  color: #000;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.btn-login-white:hover:not(:disabled) {
+  background: #f2f2f2;
+}
+
+.btn-login-white:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+.login-copy {
+  margin: 10px 0 8px;
+  text-align: center;
+  font-size: 13px;
+  color: #fff;
+}
+
+.login-copy a,
+.login-copy button {
+  border: 0;
+  background: transparent;
+  color: var(--theme-primary-color, #c10930);
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+
+.login-panel-contact {
+  margin: 0;
+  padding: 4px 5px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 900;
+  line-height: normal;
+  background: #dbdbdb;
+  color: #212529;
+}
+
+.login-panel-contact a {
+  color: #212529;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.login-hr {
+  margin: 7px 0;
+  border: 0;
+  border-top: 1px dotted #000;
+}
+
+.login-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 30px 18px;
+}
+
+.btn-apk {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 49px;
+  border: 0;
+  border-radius: 4px;
+  background: #198754;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-wa {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-radius: 4px;
+  background: #0f5b59;
+  color: #f8f9fa;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-share-apk {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 46px;
+  border: 0;
+  border-radius: 4px;
+  background: #4b278b;
+  color: #f8f9fa;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.login-error {
+  margin: 0;
+  color: #ffd4d4;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.login-otp-row {
+  display: flex;
+  gap: 8px;
+}
+
+.login-otp-row input {
+  flex: 1;
+}
+
+.login-otp-row button {
+  flex: none;
+  height: 38px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 4px;
+  background: #fff;
+  color: #000;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.login-notice {
+  font-size: 12px;
+  color: #d7ecff;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 500;
+}
+
+@media (min-width: 768px) {
+  .login-dialog {
+    width: min(800px, 100%);
+  }
+
+  .login-dialog-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+  }
+
+  .login-carousel {
+    display: block;
+    position: relative;
+    min-height: 100%;
+    background: #003d78;
+    overflow: hidden;
+  }
+
+  .login-carousel img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .login-sec {
+    padding: 24px 24px 12px;
+  }
+
+  .login-actions {
+    padding: 0 24px 18px;
+  }
+}

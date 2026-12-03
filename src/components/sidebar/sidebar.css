@@ -1,0 +1,67 @@
+.side {
+  width: 315px;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-right: 1px solid #e8e8e8;
+  min-height: 0;
+}
+
+.side-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.sport {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 0;
+  border-bottom: 1px solid #f3f3f3;
+  background: #fff;
+  color: #444;
+  font-size: 13px;
+  text-align: left;
+}
+
+.sport span { flex: 1; }
+
+.sport:hover { background: #fafafa; }
+
+.sport.active {
+  background: #ffe8ec;
+  color: var(--theme-primary-color, #c10930);
+  font-weight: 700;
+  border-left: 3px solid var(--theme-primary-color, #c10930);
+}
+
+.chev {
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid #b9b9b9;
+  border-bottom: 1.5px solid #b9b9b9;
+  transform: rotate(-45deg);
+}
+
+.promo {
+  background: #070709;
+}
+
+.promo img { width: 100%; height: auto; }
+
+.promo p { display: none; }
+
+@media (max-width: 1100px) {
+  .side { width: 220px; }
+}
+
+/* Mobile: hide left sports rail — MainNav already exposes sports (matches reddybook off-canvas pattern). */
+@media (max-width: 900px) {
+  .side {
+    display: none;
+  }
+}

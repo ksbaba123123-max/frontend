@@ -1,0 +1,14 @@
+.glyph {
+  font-size: 16px;
+  line-height: 1;
+  display: block;
+}
+
+.pulse {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #35e08a;
+  box-shadow: 0 0 0 4px rgba(53, 224, 138, 0.2);
+  display: block;
+}

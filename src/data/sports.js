@@ -1,0 +1,55 @@
+export const SPORTS = [
+  { id: "Cricket", icon: "cricket" },
+  { id: "Football", icon: "football" },
+  { id: "Tennis", icon: "tennis" },
+  { id: "Fantasy 11", icon: "fantasy" },
+  { id: "Cock Fight", icon: "cockfight" },
+  { id: "Politics", icon: "politics" },
+  { id: "Casino", icon: "casino" },
+  { id: "Sports Book", icon: "book" },
+  { id: "Predix", icon: "predix" },
+  { id: "Horse Racing", icon: "horse" },
+  { id: "Greyhound Racing", icon: "hound" },
+  { id: "Other", icon: "other" },
+  { id: "Binary", icon: "binary" },
+  { id: "Kabaddi", icon: "kabaddi" },
+  { id: "Basketball", icon: "basketball" },
+  { id: "Baseball", icon: "baseball" },
+  { id: "Table Tennis", icon: "table" },
+  { id: "Volleyball", icon: "volley" },
+  { id: "Ice Hockey", icon: "hockey" },
+  { id: "Rugby", icon: "rugby" },
+  { id: "Mixed Martial Arts", icon: "mma" },
+  { id: "Darts", icon: "darts" },
+  { id: "Futsal", icon: "futsal" },
+  { id: "Genius", icon: "genius" },
+];
+
+/** Priority strip order mirrors reddybook.info middle menus */
+export const MAIN_NAV = [
+  { id: "Home", icon: "home" },
+  { id: "In-Play", icon: "live" },
+  { id: "Cricket", icon: "cricket" },
+  { id: "Football", icon: "football" },
+  { id: "Tennis", icon: "tennis" },
+  { id: "Fantasy 11", icon: "fantasy" },
+  { id: "Cock Fight", icon: "cockfight" },
+  { id: "Politics", icon: "politics" },
+  { id: "Casino", icon: "casino" },
+  { id: "Sports Book", icon: "book" },
+  { id: "Predix", icon: "predix" },
+  ...SPORTS.filter(
+    (s) =>
+      ![
+        "Cricket",
+        "Football",
+        "Tennis",
+        "Fantasy 11",
+        "Cock Fight",
+        "Politics",
+        "Casino",
+        "Sports Book",
+        "Predix",
+      ].includes(s.id)
+  ),
+];

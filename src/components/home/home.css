@@ -1,0 +1,402 @@
+.home {
+  min-width: 0;
+  min-height: 100%;
+  background: var(--color-surface-alt, #dfe8e9);
+  color: #222;
+  font-family: var(--font-family-base);
+}
+
+/* Popular thumbs — mirrors .custom-thumb-section (90×90, gap 1px) */
+.popular-thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, 90px);
+  justify-content: space-between;
+  gap: 1px;
+  padding: 8px 10px;
+  background: var(--color-surface-alt, #dfe8e9);
+}
+
+.popular-thumb {
+  width: 90px;
+  height: 90px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+  background: #111;
+}
+
+.popular-thumb img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  display: block;
+}
+
+/* NEW LAUNCH bar — theme primary (reference .ipl) */
+.launch-title {
+  margin: 0;
+  padding: 6px;
+  text-align: center;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  background: var(--theme-primary-color, #c10930);
+}
+
+/* Swiper launch banners — slidesPerView 3, spaceBetween 2 */
+.slide-row {
+  position: relative;
+  background: #111;
+  padding: 0;
+}
+
+.slide-row .home-swiper {
+  width: 100%;
+  padding: 0;
+}
+
+.slide-row .swiper-slide {
+  height: auto;
+}
+
+.slide-nav {
+  position: absolute;
+  top: 50%;
+  z-index: 5;
+  width: 28px;
+  height: 44px;
+  margin-top: -22px;
+  border: 0;
+  border-radius: 2px;
+  background: rgba(80, 80, 80, 0.72);
+  color: #fff;
+  cursor: pointer;
+}
+
+.slide-nav::before {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: 0 auto;
+  border-style: solid;
+  border-color: #fff;
+  border-width: 0 2px 2px 0;
+}
+
+.slide-nav.prev {
+  left: 4px;
+}
+.slide-nav.prev::before {
+  transform: rotate(135deg);
+  margin-left: 10px;
+}
+
+.slide-nav.next {
+  right: 4px;
+}
+.slide-nav.next::before {
+  transform: rotate(-45deg);
+  margin-left: 6px;
+}
+
+.slide-nav:hover {
+  background: rgba(50, 50, 50, 0.9);
+}
+
+.launch-card {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: #111;
+  overflow: hidden;
+  position: relative;
+}
+
+.launch-card img {
+  display: block;
+  width: 100%;
+  height: 302px;
+  object-fit: cover;
+}
+
+.hhead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 31px;
+  padding: 0 8px;
+  background: var(--market-header-bg, #e9eff8);
+  color: #333;
+}
+
+.hhead strong {
+  min-width: 0;
+  display: inline-flex;
+  align-items: center;
+  height: 31px;
+  padding: 0 12px;
+  background: var(--theme-primary-color, #c10930);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.hcols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: min(220px, 36vw);
+  margin-left: auto;
+  margin-right: 8px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #333;
+}
+
+.hchips {
+  margin-left: 0;
+  display: flex;
+  gap: 6px;
+  flex: none;
+}
+
+.hchips button {
+  height: 20px;
+  padding: 0 9px;
+  border: 1px solid var(--theme-primary-color, #c10930);
+  border-radius: 25px;
+  background: #fff;
+  color: var(--theme-primary-color, #c10930);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.hchips .on {
+  background: #00ad6f;
+  border-color: #00ad6f;
+  color: #fff;
+}
+
+.hmatch {
+  min-width: 0;
+  padding: 6px 0 4px;
+  border-bottom: 1px solid #e4e4e4;
+  background: #fff;
+}
+
+.hinfo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 5px 8px 2px;
+}
+
+.hmeta {
+  min-width: 0;
+}
+
+.htitle {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--odds-ink, #1e1e1e);
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.hmeta > span {
+  display: block;
+  margin-top: 1px;
+  color: #8d8d8d;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.hside {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+  min-width: 0;
+  color: #666;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.hlive {
+  position: relative;
+  justify-self: center;
+  color: #1a9b4a;
+  font-size: 12px;
+  line-height: 1.2;
+}
+.hlive::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 35%;
+  height: 2px;
+  border-radius: 2px;
+  background: #1a9b4a;
+  animation: live-line 0.9s ease-in-out infinite;
+}
+@keyframes live-line {
+  0% {
+    left: 0;
+    width: 30%;
+  }
+  50% {
+    left: 20%;
+    width: 80%;
+  }
+  100% {
+    left: 70%;
+    width: 30%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hlive::after {
+    left: 0;
+    width: 100%;
+    animation: none;
+  }
+}
+
+.htv {
+  width: 16px;
+  height: 12px;
+  border: 1.5px solid #9aa3ad;
+  border-radius: 2px;
+  position: relative;
+}
+
+.htv::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  bottom: -4px;
+  height: 1.5px;
+  background: #9aa3ad;
+}
+
+.hside em {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #e23b4a;
+  color: #fff;
+  font-style: normal;
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.hside .bm {
+  background: #8d5a2b;
+}
+.hside .f {
+  background: #d23b55;
+}
+.hside .p {
+  background: #2e9e4f;
+}
+.hstar {
+  color: #8a8a8a;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.hodds {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 2px;
+  padding: 2px 4px 0;
+}
+
+.hodds button {
+  height: 28px;
+  border: 0;
+  border-radius: 0;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--odds-ink, #1e1e1e);
+  font-family: var(--font-family-base);
+}
+
+.hodds .back {
+  background: var(--back, #66d1ff);
+}
+.hodds .lay {
+  background: var(--lay, #ffb4c5);
+}
+.hodds .on {
+  outline: 2px solid #111;
+  outline-offset: -2px;
+}
+.hodds button:disabled {
+  color: #6d7a84;
+}
+.home-empty {
+  padding: 24px;
+  color: #777;
+}
+.dock {
+  display: none !important;
+}
+
+@media (max-width: 900px) {
+  .launch-card img {
+    height: 220px;
+  }
+}
+
+@media (max-width: 700px) {
+  .popular-thumbs {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2px;
+    padding: 6px;
+  }
+
+  .popular-thumb,
+  .popular-thumb img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .launch-card img {
+    height: 168px;
+  }
+
+  .hcols {
+    display: none;
+  }
+
+  .hchips {
+    margin-left: auto;
+  }
+
+  .hchips button {
+    padding: 0 6px;
+    font-size: 10px;
+  }
+
+  .hodds button {
+    height: 28px;
+    font-size: 12px;
+  }
+}

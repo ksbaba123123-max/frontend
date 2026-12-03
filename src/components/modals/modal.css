@@ -1,0 +1,290 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: rgba(0, 0, 0, 0.62);
+  overflow-y: auto;
+}
+
+.dialog {
+  width: min(440px, 100%);
+  max-height: min(86vh, 720px);
+  overflow: auto;
+  padding: 10px 18px 18px;
+  color: #f5f5f5;
+  background: #121212;
+  border: 1px solid var(--theme-primary-color, #c10930);
+  border-radius: 8px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+  font-family: var(--font-family-base, "Titillium Web", sans-serif);
+}
+
+.modal-logo {
+  width: 140px;
+  height: auto;
+  margin: 4px auto 0;
+  display: block;
+  object-fit: contain;
+}
+
+.dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4px;
+}
+
+.dialog-head h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #fff;
+}
+
+.dialog-head button {
+  border: 0;
+  background: transparent;
+  color: var(--theme-primary-color, #c10930);
+  font-size: 26px;
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #d7d7d7;
+}
+
+.form input {
+  height: 42px;
+  border-radius: 4px;
+  border: 1px solid #3a3a3a;
+  background: #1c1c1c;
+  color: #fff;
+  padding: 0 12px;
+  font-family: inherit;
+}
+
+.form input:focus {
+  outline: 1px solid var(--theme-primary-color, #c10930);
+  border-color: var(--theme-primary-color, #c10930);
+}
+
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 64px;
+  box-sizing: border-box;
+}
+
+.password-toggle-btn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #9a9a9a;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 6px;
+}
+
+.password-toggle-btn:hover {
+  color: #fff;
+}
+
+.otp-group {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+}
+
+.otp-group input {
+  flex: 1;
+}
+
+.otp-send-btn {
+  height: 42px;
+  padding: 0 12px;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 4px;
+  border: 1px solid var(--theme-primary-color, #c10930);
+  background: var(--dark-color, #343435);
+  color: #fff;
+  cursor: pointer;
+}
+
+.otp-send-btn:hover:not(:disabled) {
+  background: var(--theme-primary-color, #c10930);
+}
+
+.otp-send-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.otp-notice {
+  font-size: 11px;
+  color: #6ee7b7;
+  margin-top: 2px;
+  font-weight: 600;
+}
+
+.login-step2-header {
+  padding: 10px 12px;
+  border-radius: 4px;
+  background: #1a1a1a;
+  border: 1px solid #3a3a3a;
+}
+
+.step2-line {
+  margin: 0;
+  font-size: 12px;
+  color: #e8e8e8;
+}
+
+.step2-sub {
+  margin: 4px 0 0;
+  font-size: 11px;
+  color: #a8a8a8;
+}
+
+.gold-btn {
+  height: 42px;
+  border: 0;
+  border-radius: 4px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: #fff;
+  background: var(--theme-primary-color, #c10930);
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.gold-btn:hover:not(:disabled) {
+  background: var(--theme-secondary-color, #6d081d);
+}
+
+.gold-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.form-hint,
+.switch {
+  margin: 0;
+  color: #a8a8a8;
+  font-size: 12px;
+  text-align: center;
+}
+.form-hint b {
+  color: var(--theme-primary-color, #c10930);
+  font-weight: 800;
+}
+
+.switch {
+  border: 0;
+  background: transparent;
+  text-align: left;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.form-error {
+  margin: 0;
+  color: #ffb4c2;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+.form label.check {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+.form label.check input {
+  width: 16px;
+  height: 16px;
+  padding: 0;
+}
+.form-row .switch {
+  align-self: flex-end;
+}
+
+.line-btn,
+.apk,
+.wa,
+.share {
+  height: 42px;
+  border: 0;
+  border-radius: 4px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  color: #fff;
+  font-family: inherit;
+  cursor: pointer;
+}
+.line-btn {
+  background: #fff;
+  color: #111;
+}
+.apk {
+  background: #1f9d55;
+}
+.wa {
+  background: #1da851;
+}
+.share {
+  background: var(--theme-secondary-color, #6d081d);
+}
+
+.dialog .rules {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+
+.dialog .rules li {
+  margin: 0 0 8px;
+  line-height: 1.45;
+  font-size: 14px;
+}

@@ -1,0 +1,247 @@
+.slip {
+  flex: none;
+  width: 280px;
+  max-width: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-left: 1px solid #d5dde0;
+  z-index: 30;
+}
+
+.slip-head {
+  flex: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 36px;
+  padding: 8px 12px;
+  background: var(--theme-primary-color, #c10930);
+  color: #fff;
+  letter-spacing: 0.06em;
+}
+
+.slip-head strong {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.slip-head button,
+.pick header button,
+.open-bets button {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.slip-body {
+  overflow: auto;
+  padding: 10px;
+  background: var(--color-surface-alt, #dfe8e9);
+}
+
+.avail {
+  margin: 0 0 8px;
+  color: #444;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.pick,
+.drop {
+  border-radius: 2px;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  background: #fff;
+}
+
+.pick header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pick header b {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.pick p,
+.open-bets span {
+  margin: 4px 0 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--odds-ink, #1e1e1e);
+}
+
+.pick.back {
+  background: #e8f7ff;
+  border-left: 3px solid var(--back, #66d1ff);
+}
+
+.pick.lay {
+  background: #fff0f4;
+  border-left: 3px solid var(--lay, #ffb4c5);
+}
+
+.pick .price {
+  margin-top: 6px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.drop {
+  border: 1px dashed #b7c2c6;
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 600;
+  background: #fff;
+}
+
+.stake {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #333;
+}
+
+.stake input {
+  height: 36px;
+  border-radius: 2px;
+  border: 1px solid var(--theme-primary-color, #c10930);
+  padding: 0 10px;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: var(--font-family-base);
+  background: #fff;
+}
+
+.presets {
+  display: flex;
+  gap: 4px;
+  margin: 8px 0;
+}
+
+.chip {
+  flex: 1;
+  height: 28px;
+  border-radius: 2px;
+  border: 1px solid var(--theme-secondary-color, #6d081d);
+  background: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.chip.on,
+.chip:hover {
+  background: var(--theme-secondary-color, #6d081d);
+  color: #fff;
+  border-color: var(--theme-secondary-color, #6d081d);
+}
+
+.calc {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.calc b {
+  color: #111;
+}
+
+.place {
+  width: 100%;
+  height: 40px;
+  border: 0;
+  border-radius: 2px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #fff;
+  background: var(--theme-primary-color, #c10930);
+  font-family: var(--font-family-base);
+  cursor: pointer;
+}
+
+.place:hover:not(:disabled) {
+  background: var(--theme-secondary-color, #6d081d);
+}
+
+.place:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.fine {
+  margin: 8px 0 0;
+  color: #6b7280;
+  font-size: 11px;
+}
+
+.open-bets {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.open-bets li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 2px;
+  background: #fff;
+  border-left: 3px solid var(--back, #66d1ff);
+}
+
+.open-bets li.lay {
+  border-left-color: var(--lay, #ffb4c5);
+}
+
+.open-bets b,
+.open-bets span,
+.open-bets em {
+  display: block;
+}
+
+.open-bets b {
+  font-size: 12px;
+}
+
+.open-bets em {
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--theme-primary-color, #c10930);
+  font-style: normal;
+  font-weight: 700;
+}
+
+@media (max-width: 1180px) {
+  .slip {
+    position: fixed;
+    right: 12px;
+    bottom: 12px;
+    width: min(320px, calc(100vw - 24px));
+    max-height: min(70vh, 560px);
+    border: 1px solid #cfd8dc;
+    border-radius: 4px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+    z-index: 40;
+  }
+
+  .slip-body {
+    background: #fff;
+  }
+}
